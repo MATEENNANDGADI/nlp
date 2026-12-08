@@ -39,6 +39,7 @@ End-to-end Phase-1 NLP corpus engineering pipeline in **Hindi (Devanagari)** uni
 - `Hindi_NLP_Report.pdf` & `Hindi_NLP_Report.docx` — Full project report
 - `Hindi_NLP_Phase1_Review.pptx` — 18-slide presentation deck
 - `results/` — JSON summaries (`ingestion_manifest.json`, `validation_stats.json`, `noise_audit.json`, `lexical_stats.json`, `length_stats.json`, `analysis_summary.txt`)
+- `samples/` — Real excerpts from all 4 raw corpora and the final cleaned/segmented outputs (`hindi_clean_words.txt`, `hindi_sentences.txt`)
 - `plots/` — High-DPI diagnostic charts & diagrams
 
 ---
