@@ -13,6 +13,7 @@ hindi_utf8.txt
 hindi_clean_words.txt
 hindi_clean_for_sentences.txt
 hindi_sentences.txt
+hindi_nlp_ready.txt
 results/*.npy
 results/clean_vocab.txt
 *.part

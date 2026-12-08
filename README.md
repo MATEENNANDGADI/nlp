@@ -34,6 +34,7 @@ End-to-end Phase-1 NLP corpus engineering pipeline in **Hindi (Devanagari)** uni
 - `step4_lexical_and_zipf_analysis.py` — Pass 1 vs. Pass 2 lexical profiling, Zipf slope, coverage curves, and per-source metrics
 - `step5_segment_and_lengths.py` — Abbreviation-protected Indic NLP sentence segmentation & code-point vs. *akshara* lengths
 - `step6_generate_plots.py` — Generates diagnostic plots under `plots/`
+- `step7_lexical_nlp_pipeline.py` — Indic Unicode normalization, stop-word removal, Snowball Hindi stemming, and bigram collocations (`hindi_nlp_ready.txt`)
 - `build_diagrams.py`, `build_notebook.py`, `build_report.py`, `build_docx_report.py`, `build_ppt.py` — Deliverable builders
 - `Hindi_NLP_Phase1.ipynb` — Google Colab notebook
 - `Hindi_NLP_Report.pdf` & `Hindi_NLP_Report.docx` — Full project report
