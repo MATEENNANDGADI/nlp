@@ -1,0 +1,896 @@
+{
+  "combined_audit": {
+    "raw_tokens": 11654757,
+    "raw_types": 605301,
+    "categories": {
+      "attached_punctuation": {
+        "affected_types": 202379,
+        "pct_of_raw_v": 33.434,
+        "affected_tokens": 1118068,
+        "examples": [
+          {
+            "token": "है।",
+            "freq": 158820
+          },
+          {
+            "token": "हैं।",
+            "freq": 57649
+          },
+          {
+            "token": "है,",
+            "freq": 35388
+          },
+          {
+            "token": "था।",
+            "freq": 26268
+          },
+          {
+            "token": "है.",
+            "freq": 18936
+          },
+          {
+            "token": "थे।",
+            "freq": 14694
+          },
+          {
+            "token": "हैं,",
+            "freq": 14212
+          },
+          {
+            "token": "गया।",
+            "freq": 12538
+          },
+          {
+            "token": "थी।",
+            "freq": 12071
+          },
+          {
+            "token": "किया।",
+            "freq": 10665
+          }
+        ]
+      },
+      "english_latin": {
+        "affected_types": 81857,
+        "pct_of_raw_v": 13.523,
+        "affected_tokens": 278774,
+        "examples": [
+          {
+            "token": "of",
+            "freq": 6733
+          },
+          {
+            "token": "the",
+            "freq": 5601
+          },
+          {
+            "token": "and",
+            "freq": 4087
+          },
+          {
+            "token": "s",
+            "freq": 4036
+          },
+          {
+            "token": "in",
+            "freq": 2820
+          },
+          {
+            "token": "a",
+            "freq": 2278
+          },
+          {
+            "token": "ISBN",
+            "freq": 1738
+          },
+          {
+            "token": "to",
+            "freq": 1696
+          },
+          {
+            "token": "The",
+            "freq": 1338
+          },
+          {
+            "token": "for",
+            "freq": 969
+          }
+        ]
+      },
+      "digits_numerals": {
+        "affected_types": 61312,
+        "pct_of_raw_v": 10.129,
+        "affected_tokens": 308749,
+        "examples": [
+          {
+            "token": "1",
+            "freq": 4028
+          },
+          {
+            "token": "2",
+            "freq": 3486
+          },
+          {
+            "token": "10",
+            "freq": 3273
+          },
+          {
+            "token": "3",
+            "freq": 2910
+          },
+          {
+            "token": "5",
+            "freq": 2872
+          },
+          {
+            "token": "4",
+            "freq": 2464
+          },
+          {
+            "token": "20",
+            "freq": 2406
+          },
+          {
+            "token": "15",
+            "freq": 2219
+          },
+          {
+            "token": "6",
+            "freq": 2211
+          },
+          {
+            "token": "12",
+            "freq": 2043
+          }
+        ]
+      },
+      "zwj_zwnj": {
+        "affected_types": 4172,
+        "pct_of_raw_v": 0.689,
+        "affected_tokens": 11741,
+        "examples": [
+          {
+            "token": "सन्‌",
+            "freq": 143
+          },
+          {
+            "token": "राज्‍य",
+            "freq": 137
+          },
+          {
+            "token": "स्‍थान",
+            "freq": 133
+          },
+          {
+            "token": "उन्‍होंने",
+            "freq": 129
+          },
+          {
+            "token": "अन्‍य",
+            "freq": 100
+          },
+          {
+            "token": "दिल्‍ली",
+            "freq": 96
+          },
+          {
+            "token": "राष्‍ट्रीय",
+            "freq": 89
+          },
+          {
+            "token": "मुख्‍य",
+            "freq": 86
+          },
+          {
+            "token": "उन्‍हें",
+            "freq": 79
+          },
+          {
+            "token": "विभिन्‍न",
+            "freq": 75
+          }
+        ]
+      }
+    }
+  },
+  "cleaning_io": {
+    "lines_in": 178256,
+    "non_empty_word_lines": 123994
+  },
+  "source_audits": {
+    "iitb": {
+      "raw_tokens": 347240,
+      "raw_types": 7549,
+      "categories": {
+        "attached_punctuation": {
+          "affected_types": 1002,
+          "pct_of_raw_v": 13.273,
+          "affected_tokens": 15570,
+          "examples": [
+            {
+              "token": "है.",
+              "freq": 2131
+            },
+            {
+              "token": "से.",
+              "freq": 907
+            },
+            {
+              "token": "है,",
+              "freq": 518
+            },
+            {
+              "token": "हैं?",
+              "freq": 382
+            },
+            {
+              "token": "हैं.",
+              "freq": 381
+            },
+            {
+              "token": "करें.",
+              "freq": 369
+            },
+            {
+              "token": "चाहिए.",
+              "freq": 234
+            },
+            {
+              "token": "है?",
+              "freq": 223
+            },
+            {
+              "token": "है...",
+              "freq": 217
+            },
+            {
+              "token": "रखें.",
+              "freq": 199
+            }
+          ]
+        },
+        "english_latin": {
+          "affected_types": 2120,
+          "pct_of_raw_v": 28.083,
+          "affected_tokens": 42784,
+          "examples": [
+            {
+              "token": "s",
+              "freq": 3997
+            },
+            {
+              "token": "a",
+              "freq": 1256
+            },
+            {
+              "token": "s'",
+              "freq": 911
+            },
+            {
+              "token": "s\"",
+              "freq": 905
+            },
+            {
+              "token": "the",
+              "freq": 691
+            },
+            {
+              "token": "R)",
+              "freq": 472
+            },
+            {
+              "token": "A)",
+              "freq": 436
+            },
+            {
+              "token": "s)",
+              "freq": 430
+            },
+            {
+              "token": "hi.",
+              "freq": 426
+            },
+            {
+              "token": "po",
+              "freq": 426
+            }
+          ]
+        },
+        "digits_numerals": {
+          "affected_types": 285,
+          "pct_of_raw_v": 3.775,
+          "affected_tokens": 3661,
+          "examples": [
+            {
+              "token": "2",
+              "freq": 294
+            },
+            {
+              "token": "1",
+              "freq": 200
+            },
+            {
+              "token": "gnome-2-2.",
+              "freq": 170
+            },
+            {
+              "token": "3",
+              "freq": 162
+            },
+            {
+              "token": "2.",
+              "freq": 136
+            },
+            {
+              "token": "2.0)",
+              "freq": 57
+            },
+            {
+              "token": "02i",
+              "freq": 55
+            },
+            {
+              "token": "245",
+              "freq": 54
+            },
+            {
+              "token": "02i:%",
+              "freq": 50
+            },
+            {
+              "token": "md5",
+              "freq": 50
+            }
+          ]
+        },
+        "zwj_zwnj": {
+          "affected_types": 0,
+          "pct_of_raw_v": 0.0,
+          "affected_tokens": 0,
+          "examples": []
+        }
+      }
+    },
+    "indiccorp": {
+      "raw_tokens": 1553976,
+      "raw_types": 95359,
+      "categories": {
+        "attached_punctuation": {
+          "affected_types": 24903,
+          "pct_of_raw_v": 26.115,
+          "affected_tokens": 128129,
+          "examples": [
+            {
+              "token": "है।",
+              "freq": 20142
+            },
+            {
+              "token": "हैं।",
+              "freq": 7507
+            },
+            {
+              "token": "है.",
+              "freq": 4618
+            },
+            {
+              "token": "है,",
+              "freq": 3379
+            },
+            {
+              "token": "था।",
+              "freq": 2866
+            },
+            {
+              "token": "गया।",
+              "freq": 1897
+            },
+            {
+              "token": "हैं.",
+              "freq": 1890
+            },
+            {
+              "token": "थे।",
+              "freq": 1757
+            },
+            {
+              "token": "थी।",
+              "freq": 1736
+            },
+            {
+              "token": "हैं,",
+              "freq": 1589
+            }
+          ]
+        },
+        "english_latin": {
+          "affected_types": 5042,
+          "pct_of_raw_v": 5.287,
+          "affected_tokens": 9290,
+          "examples": [
+            {
+              "token": "Read",
+              "freq": 137
+            },
+            {
+              "token": "Home",
+              "freq": 108
+            },
+            {
+              "token": "in",
+              "freq": 83
+            },
+            {
+              "token": "Also",
+              "freq": 65
+            },
+            {
+              "token": "PM",
+              "freq": 50
+            },
+            {
+              "token": "WWE",
+              "freq": 42
+            },
+            {
+              "token": "News",
+              "freq": 41
+            },
+            {
+              "token": "of",
+              "freq": 36
+            },
+            {
+              "token": "Hindi",
+              "freq": 32
+            },
+            {
+              "token": "News:",
+              "freq": 31
+            }
+          ]
+        },
+        "digits_numerals": {
+          "affected_types": 6063,
+          "pct_of_raw_v": 6.358,
+          "affected_tokens": 26097,
+          "examples": [
+            {
+              "token": "10",
+              "freq": 732
+            },
+            {
+              "token": "20",
+              "freq": 482
+            },
+            {
+              "token": "2",
+              "freq": 466
+            },
+            {
+              "token": "15",
+              "freq": 465
+            },
+            {
+              "token": "3",
+              "freq": 412
+            },
+            {
+              "token": "12",
+              "freq": 409
+            },
+            {
+              "token": "5",
+              "freq": 398
+            },
+            {
+              "token": "1",
+              "freq": 387
+            },
+            {
+              "token": "30",
+              "freq": 383
+            },
+            {
+              "token": "11",
+              "freq": 351
+            }
+          ]
+        },
+        "zwj_zwnj": {
+          "affected_types": 1372,
+          "pct_of_raw_v": 1.439,
+          "affected_tokens": 2866,
+          "examples": [
+            {
+              "token": "उन्‍होंने",
+              "freq": 78
+            },
+            {
+              "token": "दिल्‍ली",
+              "freq": 53
+            },
+            {
+              "token": "उन्‍हें",
+              "freq": 38
+            },
+            {
+              "token": "ज्‍यादा",
+              "freq": 35
+            },
+            {
+              "token": "फिल्‍म",
+              "freq": 30
+            },
+            {
+              "token": "मुख्‍यमंत्री",
+              "freq": 25
+            },
+            {
+              "token": "क्‍या",
+              "freq": 23
+            },
+            {
+              "token": "रिजल्‍ट",
+              "freq": 23
+            },
+            {
+              "token": "बच्‍चों",
+              "freq": 18
+            },
+            {
+              "token": "अन्‍य",
+              "freq": 18
+            }
+          ]
+        }
+      }
+    },
+    "sangraha": {
+      "raw_tokens": 4184780,
+      "raw_types": 238946,
+      "categories": {
+        "attached_punctuation": {
+          "affected_types": 66462,
+          "pct_of_raw_v": 27.815,
+          "affected_tokens": 365895,
+          "examples": [
+            {
+              "token": "है।",
+              "freq": 52823
+            },
+            {
+              "token": "हैं।",
+              "freq": 19781
+            },
+            {
+              "token": "है,",
+              "freq": 14550
+            },
+            {
+              "token": "है.",
+              "freq": 11840
+            },
+            {
+              "token": "था।",
+              "freq": 7277
+            },
+            {
+              "token": "हैं,",
+              "freq": 6086
+            },
+            {
+              "token": "हैं.",
+              "freq": 4800
+            },
+            {
+              "token": "थी।",
+              "freq": 3996
+            },
+            {
+              "token": "थे।",
+              "freq": 3903
+            },
+            {
+              "token": "गया।",
+              "freq": 3504
+            }
+          ]
+        },
+        "english_latin": {
+          "affected_types": 20536,
+          "pct_of_raw_v": 8.594,
+          "affected_tokens": 60638,
+          "examples": [
+            {
+              "token": "the",
+              "freq": 1252
+            },
+            {
+              "token": "of",
+              "freq": 989
+            },
+            {
+              "token": "and",
+              "freq": 799
+            },
+            {
+              "token": "in",
+              "freq": 628
+            },
+            {
+              "token": "to",
+              "freq": 581
+            },
+            {
+              "token": "news",
+              "freq": 358
+            },
+            {
+              "token": "This",
+              "freq": 356
+            },
+            {
+              "token": "website",
+              "freq": 341
+            },
+            {
+              "token": "Hindi",
+              "freq": 329
+            },
+            {
+              "token": "Code",
+              "freq": 309
+            }
+          ]
+        },
+        "digits_numerals": {
+          "affected_types": 13086,
+          "pct_of_raw_v": 5.477,
+          "affected_tokens": 74207,
+          "examples": [
+            {
+              "token": "1",
+              "freq": 1560
+            },
+            {
+              "token": "10",
+              "freq": 1395
+            },
+            {
+              "token": "2",
+              "freq": 1350
+            },
+            {
+              "token": "5",
+              "freq": 1325
+            },
+            {
+              "token": "3",
+              "freq": 1134
+            },
+            {
+              "token": "4",
+              "freq": 1117
+            },
+            {
+              "token": "20",
+              "freq": 888
+            },
+            {
+              "token": "15",
+              "freq": 854
+            },
+            {
+              "token": "6",
+              "freq": 850
+            },
+            {
+              "token": "12",
+              "freq": 796
+            }
+          ]
+        },
+        "zwj_zwnj": {
+          "affected_types": 0,
+          "pct_of_raw_v": 0.0,
+          "affected_tokens": 0,
+          "examples": []
+        }
+      }
+    },
+    "wikipedia": {
+      "raw_tokens": 5568761,
+      "raw_types": 403797,
+      "categories": {
+        "attached_punctuation": {
+          "affected_types": 140453,
+          "pct_of_raw_v": 34.783,
+          "affected_tokens": 608474,
+          "examples": [
+            {
+              "token": "है।",
+              "freq": 85848
+            },
+            {
+              "token": "हैं।",
+              "freq": 30360
+            },
+            {
+              "token": "है,",
+              "freq": 16941
+            },
+            {
+              "token": "था।",
+              "freq": 16125
+            },
+            {
+              "token": "थे।",
+              "freq": 9034
+            },
+            {
+              "token": "गया।",
+              "freq": 7136
+            },
+            {
+              "token": "किया।",
+              "freq": 6758
+            },
+            {
+              "token": "हैं,",
+              "freq": 6390
+            },
+            {
+              "token": "थी।",
+              "freq": 6339
+            },
+            {
+              "token": "में,",
+              "freq": 5700
+            }
+          ]
+        },
+        "english_latin": {
+          "affected_types": 62023,
+          "pct_of_raw_v": 15.36,
+          "affected_tokens": 166062,
+          "examples": [
+            {
+              "token": "of",
+              "freq": 5440
+            },
+            {
+              "token": "the",
+              "freq": 3645
+            },
+            {
+              "token": "and",
+              "freq": 3205
+            },
+            {
+              "token": "in",
+              "freq": 2011
+            },
+            {
+              "token": "ISBN",
+              "freq": 1735
+            },
+            {
+              "token": "The",
+              "freq": 1149
+            },
+            {
+              "token": "to",
+              "freq": 991
+            },
+            {
+              "token": "a",
+              "freq": 801
+            },
+            {
+              "token": "by",
+              "freq": 685
+            },
+            {
+              "token": "on",
+              "freq": 642
+            }
+          ]
+        },
+        "digits_numerals": {
+          "affected_types": 49416,
+          "pct_of_raw_v": 12.238,
+          "affected_tokens": 204784,
+          "examples": [
+            {
+              "token": "1",
+              "freq": 1881
+            },
+            {
+              "token": "2",
+              "freq": 1376
+            },
+            {
+              "token": "3",
+              "freq": 1202
+            },
+            {
+              "token": "5",
+              "freq": 1138
+            },
+            {
+              "token": "10",
+              "freq": 1115
+            },
+            {
+              "token": "20",
+              "freq": 1036
+            },
+            {
+              "token": "4",
+              "freq": 998
+            },
+            {
+              "token": "6",
+              "freq": 988
+            },
+            {
+              "token": "2007",
+              "freq": 963
+            },
+            {
+              "token": "2006",
+              "freq": 917
+            }
+          ]
+        },
+        "zwj_zwnj": {
+          "affected_types": 3240,
+          "pct_of_raw_v": 0.802,
+          "affected_tokens": 8875,
+          "examples": [
+            {
+              "token": "सन्‌",
+              "freq": 142
+            },
+            {
+              "token": "स्‍थान",
+              "freq": 126
+            },
+            {
+              "token": "राज्‍य",
+              "freq": 119
+            },
+            {
+              "token": "अन्‍य",
+              "freq": 82
+            },
+            {
+              "token": "राष्‍ट्रीय",
+              "freq": 77
+            },
+            {
+              "token": "मुख्‍य",
+              "freq": 75
+            },
+            {
+              "token": "विभिन्‍न",
+              "freq": 72
+            },
+            {
+              "token": "विश्‍वविद्यालय",
+              "freq": 72
+            },
+            {
+              "token": "स्‍थापना",
+              "freq": 71
+            },
+            {
+              "token": "विश्‍व",
+              "freq": 64
+            }
+          ]
+        }
+      }
+    }
+  }
+}

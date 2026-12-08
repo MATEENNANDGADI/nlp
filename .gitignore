@@ -1,0 +1,22 @@
+# Python environments & caches
+.venv/
+.venv_hindi/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Large corpus files & caches (exceed GitHub 100 MB limit; regenerate via step1-step5)
+hindi-wiki/
+corpus_sources/
+hindi_raw.txt
+hindi_utf8.txt
+hindi_clean_words.txt
+hindi_clean_for_sentences.txt
+hindi_sentences.txt
+results/*.npy
+results/clean_vocab.txt
+*.part
+
+# Temporary build files
+assets/_edge_profile/
+assets/_report_build.html

@@ -1,0 +1,32 @@
+{
+  "total_docs": 50000,
+  "raw_file": "hindi_raw.txt",
+  "raw_bytes": 154537315,
+  "raw_mb": 147.38,
+  "sources": {
+    "wikipedia": {
+      "source": "Hindi Wikipedia (Local)",
+      "domain": "Encyclopedic",
+      "docs": 10000,
+      "chars": 30526608
+    },
+    "indiccorp": {
+      "source": "AI4Bharat IndicCorp v2 (hi-1)",
+      "domain": "News & Web Crawl",
+      "docs": 25000,
+      "chars": 7918822
+    },
+    "iitb_en_hi": {
+      "source": "CFILT IITB En-Hi (hi side)",
+      "domain": "Formal / Parallel",
+      "docs": 5000,
+      "chars": 1847192
+    },
+    "sangraha": {
+      "source": "AI4Bharat Sangraha (verified/hin)",
+      "domain": "Curated Web",
+      "docs": 10000,
+      "chars": 21433588
+    }
+  }
+}

@@ -1,0 +1,1282 @@
+{
+  "raw": {
+    "label": "Raw Combined Corpus",
+    "total_tokens": 11654757,
+    "total_types": 605301,
+    "ttr": 0.051936,
+    "hapax_count": 400742,
+    "hapax_pct": 66.21,
+    "zipf_alpha": 1.3158,
+    "top_25": [
+      {
+        "rank": 1,
+        "token": "के",
+        "freq": 457089,
+        "pct": 3.9219
+      },
+      {
+        "rank": 2,
+        "token": "में",
+        "freq": 341708,
+        "pct": 2.9319
+      },
+      {
+        "rank": 3,
+        "token": "की",
+        "freq": 241648,
+        "pct": 2.0734
+      },
+      {
+        "rank": 4,
+        "token": "और",
+        "freq": 191283,
+        "pct": 1.6412
+      },
+      {
+        "rank": 5,
+        "token": "से",
+        "freq": 184812,
+        "pct": 1.5857
+      },
+      {
+        "rank": 6,
+        "token": "का",
+        "freq": 173155,
+        "pct": 1.4857
+      },
+      {
+        "rank": 7,
+        "token": "को",
+        "freq": 171186,
+        "pct": 1.4688
+      },
+      {
+        "rank": 8,
+        "token": "है।",
+        "freq": 158820,
+        "pct": 1.3627
+      },
+      {
+        "rank": 9,
+        "token": "ने",
+        "freq": 100838,
+        "pct": 0.8652
+      },
+      {
+        "rank": 10,
+        "token": "पर",
+        "freq": 100373,
+        "pct": 0.8612
+      },
+      {
+        "rank": 11,
+        "token": "है",
+        "freq": 99080,
+        "pct": 0.8501
+      },
+      {
+        "rank": 12,
+        "token": "एक",
+        "freq": 87183,
+        "pct": 0.748
+      },
+      {
+        "rank": 13,
+        "token": "भी",
+        "freq": 77500,
+        "pct": 0.665
+      },
+      {
+        "rank": 14,
+        "token": "कि",
+        "freq": 70708,
+        "pct": 0.6067
+      },
+      {
+        "rank": 15,
+        "token": "लिए",
+        "freq": 62239,
+        "pct": 0.534
+      },
+      {
+        "rank": 16,
+        "token": "==",
+        "freq": 60600,
+        "pct": 0.52
+      },
+      {
+        "rank": 17,
+        "token": "हैं।",
+        "freq": 57649,
+        "pct": 0.4946
+      },
+      {
+        "rank": 18,
+        "token": "इस",
+        "freq": 57069,
+        "pct": 0.4897
+      },
+      {
+        "rank": 19,
+        "token": "*",
+        "freq": 55787,
+        "pct": 0.4787
+      },
+      {
+        "rank": 20,
+        "token": "नहीं",
+        "freq": 51507,
+        "pct": 0.4419
+      },
+      {
+        "rank": 21,
+        "token": "यह",
+        "freq": 50757,
+        "pct": 0.4355
+      },
+      {
+        "rank": 22,
+        "token": "कर",
+        "freq": 49188,
+        "pct": 0.422
+      },
+      {
+        "rank": 23,
+        "token": "===",
+        "freq": 48832,
+        "pct": 0.419
+      },
+      {
+        "rank": 24,
+        "token": "ही",
+        "freq": 45214,
+        "pct": 0.3879
+      },
+      {
+        "rank": 25,
+        "token": "किया",
+        "freq": 44798,
+        "pct": 0.3844
+      }
+    ],
+    "coverage": {
+      "10": {
+        "types_needed": 4,
+        "pct_of_types": 0.0007,
+        "tokens_covered": 1231728
+      },
+      "25": {
+        "types_needed": 23,
+        "pct_of_types": 0.0038,
+        "tokens_covered": 2949011
+      },
+      "50": {
+        "types_needed": 365,
+        "pct_of_types": 0.0603,
+        "tokens_covered": 5829306
+      },
+      "75": {
+        "types_needed": 3712,
+        "pct_of_types": 0.6132,
+        "tokens_covered": 8741119
+      },
+      "90": {
+        "types_needed": 30366,
+        "pct_of_types": 5.0167,
+        "tokens_covered": 10489288
+      },
+      "95": {
+        "types_needed": 119412,
+        "pct_of_types": 19.7277,
+        "tokens_covered": 11072022
+      },
+      "99": {
+        "types_needed": 488754,
+        "pct_of_types": 80.7456,
+        "tokens_covered": 11538210
+      }
+    }
+  },
+  "clean": {
+    "label": "Clean Combined Corpus",
+    "total_tokens": 10910619,
+    "total_types": 308521,
+    "ttr": 0.028277,
+    "hapax_count": 180024,
+    "hapax_pct": 58.35,
+    "zipf_alpha": 1.4705,
+    "top_25": [
+      {
+        "rank": 1,
+        "token": "के",
+        "freq": 458671,
+        "pct": 4.2039
+      },
+      {
+        "rank": 2,
+        "token": "में",
+        "freq": 352200,
+        "pct": 3.228
+      },
+      {
+        "rank": 3,
+        "token": "है",
+        "freq": 325117,
+        "pct": 2.9798
+      },
+      {
+        "rank": 4,
+        "token": "की",
+        "freq": 250300,
+        "pct": 2.2941
+      },
+      {
+        "rank": 5,
+        "token": "और",
+        "freq": 192039,
+        "pct": 1.7601
+      },
+      {
+        "rank": 6,
+        "token": "से",
+        "freq": 188841,
+        "pct": 1.7308
+      },
+      {
+        "rank": 7,
+        "token": "का",
+        "freq": 174105,
+        "pct": 1.5957
+      },
+      {
+        "rank": 8,
+        "token": "को",
+        "freq": 172624,
+        "pct": 1.5822
+      },
+      {
+        "rank": 9,
+        "token": "हैं",
+        "freq": 114012,
+        "pct": 1.045
+      },
+      {
+        "rank": 10,
+        "token": "पर",
+        "freq": 102304,
+        "pct": 0.9377
+      },
+      {
+        "rank": 11,
+        "token": "ने",
+        "freq": 101259,
+        "pct": 0.9281
+      },
+      {
+        "rank": 12,
+        "token": "एक",
+        "freq": 89569,
+        "pct": 0.8209
+      },
+      {
+        "rank": 13,
+        "token": "भी",
+        "freq": 78382,
+        "pct": 0.7184
+      },
+      {
+        "rank": 14,
+        "token": "कि",
+        "freq": 72456,
+        "pct": 0.6641
+      },
+      {
+        "rank": 15,
+        "token": "लिए",
+        "freq": 65338,
+        "pct": 0.5988
+      },
+      {
+        "rank": 16,
+        "token": "किया",
+        "freq": 59255,
+        "pct": 0.5431
+      },
+      {
+        "rank": 17,
+        "token": "इस",
+        "freq": 57547,
+        "pct": 0.5274
+      },
+      {
+        "rank": 18,
+        "token": "नहीं",
+        "freq": 54838,
+        "pct": 0.5026
+      },
+      {
+        "rank": 19,
+        "token": "था",
+        "freq": 52314,
+        "pct": 0.4795
+      },
+      {
+        "rank": 20,
+        "token": "यह",
+        "freq": 51487,
+        "pct": 0.4719
+      },
+      {
+        "rank": 21,
+        "token": "कर",
+        "freq": 49615,
+        "pct": 0.4547
+      },
+      {
+        "rank": 22,
+        "token": "गया",
+        "freq": 48530,
+        "pct": 0.4448
+      },
+      {
+        "rank": 23,
+        "token": "ही",
+        "freq": 45917,
+        "pct": 0.4208
+      },
+      {
+        "rank": 24,
+        "token": "हो",
+        "freq": 43673,
+        "pct": 0.4003
+      },
+      {
+        "rank": 25,
+        "token": "करने",
+        "freq": 37059,
+        "pct": 0.3397
+      }
+    ],
+    "coverage": {
+      "10": {
+        "types_needed": 3,
+        "pct_of_types": 0.001,
+        "tokens_covered": 1135988
+      },
+      "25": {
+        "types_needed": 15,
+        "pct_of_types": 0.0049,
+        "tokens_covered": 2737217
+      },
+      "50": {
+        "types_needed": 244,
+        "pct_of_types": 0.0791,
+        "tokens_covered": 5457229
+      },
+      "75": {
+        "types_needed": 2222,
+        "pct_of_types": 0.7202,
+        "tokens_covered": 8183048
+      },
+      "90": {
+        "types_needed": 11856,
+        "pct_of_types": 3.8429,
+        "tokens_covered": 9819615
+      },
+      "95": {
+        "types_needed": 33086,
+        "pct_of_types": 10.7241,
+        "tokens_covered": 10365092
+      },
+      "99": {
+        "types_needed": 199415,
+        "pct_of_types": 64.6358,
+        "tokens_covered": 10801513
+      }
+    }
+  },
+  "comparison": {
+    "tokens_change_pct": -6.38,
+    "types_change_pct": -49.03,
+    "types_removed": 296780,
+    "ttr_change_pct": -45.55,
+    "hapax_change_pct": -55.08,
+    "cov50_change_pct": -33.15,
+    "cov90_change_pct": -60.96,
+    "cov95_change_pct": -72.29
+  },
+  "sources": {
+    "iitb": {
+      "raw": {
+        "label": "iitb (raw)",
+        "total_tokens": 347240,
+        "total_types": 7549,
+        "ttr": 0.02174,
+        "hapax_count": 674,
+        "hapax_pct": 8.93,
+        "zipf_alpha": 1.3942,
+        "top_25": [
+          {
+            "rank": 1,
+            "token": "के",
+            "freq": 10043,
+            "pct": 2.8922
+          },
+          {
+            "rank": 2,
+            "token": "को",
+            "freq": 7412,
+            "pct": 2.1345
+          },
+          {
+            "rank": 3,
+            "token": "नहीं",
+            "freq": 7350,
+            "pct": 2.1167
+          },
+          {
+            "rank": 4,
+            "token": "में",
+            "freq": 7025,
+            "pct": 2.0231
+          },
+          {
+            "rank": 5,
+            "token": "है",
+            "freq": 6397,
+            "pct": 1.8422
+          },
+          {
+            "rank": 6,
+            "token": "(_",
+            "freq": 6299,
+            "pct": 1.814
+          },
+          {
+            "rank": 7,
+            "token": "करें",
+            "freq": 5927,
+            "pct": 1.7069
+          },
+          {
+            "rank": 8,
+            "token": "लिए",
+            "freq": 4305,
+            "pct": 1.2398
+          },
+          {
+            "rank": 9,
+            "token": "का",
+            "freq": 4114,
+            "pct": 1.1848
+          },
+          {
+            "rank": 10,
+            "token": "s",
+            "freq": 3997,
+            "pct": 1.1511
+          }
+        ],
+        "coverage": {
+          "10": {
+            "types_needed": 5,
+            "pct_of_types": 0.0662,
+            "tokens_covered": 38227
+          },
+          "25": {
+            "types_needed": 20,
+            "pct_of_types": 0.2649,
+            "tokens_covered": 87744
+          },
+          "50": {
+            "types_needed": 146,
+            "pct_of_types": 1.934,
+            "tokens_covered": 173909
+          },
+          "75": {
+            "types_needed": 728,
+            "pct_of_types": 9.6437,
+            "tokens_covered": 260462
+          },
+          "90": {
+            "types_needed": 2149,
+            "pct_of_types": 28.4673,
+            "tokens_covered": 312529
+          },
+          "95": {
+            "types_needed": 3542,
+            "pct_of_types": 46.9201,
+            "tokens_covered": 329880
+          },
+          "99": {
+            "types_needed": 5838,
+            "pct_of_types": 77.3347,
+            "tokens_covered": 343770
+          }
+        }
+      },
+      "clean": {
+        "label": "iitb (clean)",
+        "total_tokens": 291031,
+        "total_types": 4249,
+        "ttr": 0.0146,
+        "hapax_count": 305,
+        "hapax_pct": 7.18,
+        "zipf_alpha": 1.4673,
+        "top_25": [
+          {
+            "rank": 1,
+            "token": "के",
+            "freq": 10097,
+            "pct": 3.4694
+          },
+          {
+            "rank": 2,
+            "token": "है",
+            "freq": 9747,
+            "pct": 3.3491
+          },
+          {
+            "rank": 3,
+            "token": "नहीं",
+            "freq": 7644,
+            "pct": 2.6265
+          },
+          {
+            "rank": 4,
+            "token": "को",
+            "freq": 7538,
+            "pct": 2.5901
+          },
+          {
+            "rank": 5,
+            "token": "में",
+            "freq": 7252,
+            "pct": 2.4918
+          },
+          {
+            "rank": 6,
+            "token": "करें",
+            "freq": 6710,
+            "pct": 2.3056
+          },
+          {
+            "rank": 7,
+            "token": "से",
+            "freq": 4639,
+            "pct": 1.594
+          },
+          {
+            "rank": 8,
+            "token": "लिए",
+            "freq": 4566,
+            "pct": 1.5689
+          },
+          {
+            "rank": 9,
+            "token": "का",
+            "freq": 4181,
+            "pct": 1.4366
+          },
+          {
+            "rank": 10,
+            "token": "की",
+            "freq": 3449,
+            "pct": 1.1851
+          }
+        ],
+        "coverage": {
+          "10": {
+            "types_needed": 4,
+            "pct_of_types": 0.0941,
+            "tokens_covered": 35026
+          },
+          "25": {
+            "types_needed": 13,
+            "pct_of_types": 0.306,
+            "tokens_covered": 74129
+          },
+          "50": {
+            "types_needed": 92,
+            "pct_of_types": 2.1652,
+            "tokens_covered": 145678
+          },
+          "75": {
+            "types_needed": 434,
+            "pct_of_types": 10.2142,
+            "tokens_covered": 218332
+          },
+          "90": {
+            "types_needed": 1173,
+            "pct_of_types": 27.6065,
+            "tokens_covered": 261941
+          },
+          "95": {
+            "types_needed": 1885,
+            "pct_of_types": 44.3634,
+            "tokens_covered": 276481
+          },
+          "99": {
+            "types_needed": 3195,
+            "pct_of_types": 75.1942,
+            "tokens_covered": 288122
+          }
+        }
+      }
+    },
+    "indiccorp": {
+      "raw": {
+        "label": "indiccorp (raw)",
+        "total_tokens": 1553976,
+        "total_types": 95359,
+        "ttr": 0.061365,
+        "hapax_count": 56355,
+        "hapax_pct": 59.1,
+        "zipf_alpha": 1.1866,
+        "top_25": [
+          {
+            "rank": 1,
+            "token": "के",
+            "freq": 64503,
+            "pct": 4.1508
+          },
+          {
+            "rank": 2,
+            "token": "में",
+            "freq": 49246,
+            "pct": 3.169
+          },
+          {
+            "rank": 3,
+            "token": "की",
+            "freq": 38644,
+            "pct": 2.4868
+          },
+          {
+            "rank": 4,
+            "token": "को",
+            "freq": 30214,
+            "pct": 1.9443
+          },
+          {
+            "rank": 5,
+            "token": "से",
+            "freq": 28311,
+            "pct": 1.8218
+          },
+          {
+            "rank": 6,
+            "token": "ने",
+            "freq": 22464,
+            "pct": 1.4456
+          },
+          {
+            "rank": 7,
+            "token": "का",
+            "freq": 20912,
+            "pct": 1.3457
+          },
+          {
+            "rank": 8,
+            "token": "है।",
+            "freq": 20142,
+            "pct": 1.2962
+          },
+          {
+            "rank": 9,
+            "token": "और",
+            "freq": 20137,
+            "pct": 1.2958
+          },
+          {
+            "rank": 10,
+            "token": "पर",
+            "freq": 18109,
+            "pct": 1.1653
+          }
+        ],
+        "coverage": {
+          "10": {
+            "types_needed": 4,
+            "pct_of_types": 0.0042,
+            "tokens_covered": 182607
+          },
+          "25": {
+            "types_needed": 17,
+            "pct_of_types": 0.0178,
+            "tokens_covered": 388619
+          },
+          "50": {
+            "types_needed": 246,
+            "pct_of_types": 0.258,
+            "tokens_covered": 777145
+          },
+          "75": {
+            "types_needed": 2028,
+            "pct_of_types": 2.1267,
+            "tokens_covered": 1165492
+          },
+          "90": {
+            "types_needed": 10912,
+            "pct_of_types": 11.4431,
+            "tokens_covered": 1398587
+          },
+          "95": {
+            "types_needed": 28333,
+            "pct_of_types": 29.7119,
+            "tokens_covered": 1476279
+          },
+          "99": {
+            "types_needed": 79820,
+            "pct_of_types": 83.7047,
+            "tokens_covered": 1538437
+          }
+        }
+      },
+      "clean": {
+        "label": "indiccorp (clean)",
+        "total_tokens": 1524389,
+        "total_types": 62381,
+        "ttr": 0.040922,
+        "hapax_count": 30641,
+        "hapax_pct": 49.12,
+        "zipf_alpha": 1.3549,
+        "top_25": [
+          {
+            "rank": 1,
+            "token": "के",
+            "freq": 64639,
+            "pct": 4.2403
+          },
+          {
+            "rank": 2,
+            "token": "में",
+            "freq": 49638,
+            "pct": 3.2563
+          },
+          {
+            "rank": 3,
+            "token": "है",
+            "freq": 40993,
+            "pct": 2.6891
+          },
+          {
+            "rank": 4,
+            "token": "की",
+            "freq": 39931,
+            "pct": 2.6195
+          },
+          {
+            "rank": 5,
+            "token": "को",
+            "freq": 30342,
+            "pct": 1.9904
+          },
+          {
+            "rank": 6,
+            "token": "से",
+            "freq": 28487,
+            "pct": 1.8687
+          },
+          {
+            "rank": 7,
+            "token": "ने",
+            "freq": 22496,
+            "pct": 1.4757
+          },
+          {
+            "rank": 8,
+            "token": "का",
+            "freq": 21007,
+            "pct": 1.3781
+          },
+          {
+            "rank": 9,
+            "token": "और",
+            "freq": 20193,
+            "pct": 1.3247
+          },
+          {
+            "rank": 10,
+            "token": "पर",
+            "freq": 18229,
+            "pct": 1.1958
+          }
+        ],
+        "coverage": {
+          "10": {
+            "types_needed": 3,
+            "pct_of_types": 0.0048,
+            "tokens_covered": 155270
+          },
+          "25": {
+            "types_needed": 14,
+            "pct_of_types": 0.0224,
+            "tokens_covered": 388819
+          },
+          "50": {
+            "types_needed": 182,
+            "pct_of_types": 0.2918,
+            "tokens_covered": 762857
+          },
+          "75": {
+            "types_needed": 1499,
+            "pct_of_types": 2.403,
+            "tokens_covered": 1143347
+          },
+          "90": {
+            "types_needed": 6864,
+            "pct_of_types": 11.0034,
+            "tokens_covered": 1371966
+          },
+          "95": {
+            "types_needed": 15252,
+            "pct_of_types": 24.4498,
+            "tokens_covered": 1448172
+          },
+          "99": {
+            "types_needed": 47138,
+            "pct_of_types": 75.5647,
+            "tokens_covered": 1509146
+          }
+        }
+      }
+    },
+    "sangraha": {
+      "raw": {
+        "label": "sangraha (raw)",
+        "total_tokens": 4184780,
+        "total_types": 238946,
+        "ttr": 0.057099,
+        "hapax_count": 151478,
+        "hapax_pct": 63.39,
+        "zipf_alpha": 1.3344,
+        "top_25": [
+          {
+            "rank": 1,
+            "token": "के",
+            "freq": 160671,
+            "pct": 3.8394
+          },
+          {
+            "rank": 2,
+            "token": "में",
+            "freq": 116913,
+            "pct": 2.7938
+          },
+          {
+            "rank": 3,
+            "token": "की",
+            "freq": 91051,
+            "pct": 2.1758
+          },
+          {
+            "rank": 4,
+            "token": "को",
+            "freq": 69683,
+            "pct": 1.6652
+          },
+          {
+            "rank": 5,
+            "token": "से",
+            "freq": 68868,
+            "pct": 1.6457
+          },
+          {
+            "rank": 6,
+            "token": "और",
+            "freq": 68193,
+            "pct": 1.6295
+          },
+          {
+            "rank": 7,
+            "token": "का",
+            "freq": 55071,
+            "pct": 1.316
+          },
+          {
+            "rank": 8,
+            "token": "है।",
+            "freq": 52823,
+            "pct": 1.2623
+          },
+          {
+            "rank": 9,
+            "token": "ने",
+            "freq": 42715,
+            "pct": 1.0207
+          },
+          {
+            "rank": 10,
+            "token": "है",
+            "freq": 42653,
+            "pct": 1.0192
+          }
+        ],
+        "coverage": {
+          "10": {
+            "types_needed": 4,
+            "pct_of_types": 0.0017,
+            "tokens_covered": 438318
+          },
+          "25": {
+            "types_needed": 20,
+            "pct_of_types": 0.0084,
+            "tokens_covered": 1050242
+          },
+          "50": {
+            "types_needed": 278,
+            "pct_of_types": 0.1163,
+            "tokens_covered": 2093050
+          },
+          "75": {
+            "types_needed": 2687,
+            "pct_of_types": 1.1245,
+            "tokens_covered": 3138636
+          },
+          "90": {
+            "types_needed": 18344,
+            "pct_of_types": 7.677,
+            "tokens_covered": 3766305
+          },
+          "95": {
+            "types_needed": 58588,
+            "pct_of_types": 24.5193,
+            "tokens_covered": 3975542
+          },
+          "99": {
+            "types_needed": 197099,
+            "pct_of_types": 82.4868,
+            "tokens_covered": 4142933
+          }
+        }
+      },
+      "clean": {
+        "label": "sangraha (clean)",
+        "total_tokens": 4019773,
+        "total_types": 154964,
+        "ttr": 0.03855,
+        "hapax_count": 90056,
+        "hapax_pct": 58.11,
+        "zipf_alpha": 1.4354,
+        "top_25": [
+          {
+            "rank": 1,
+            "token": "के",
+            "freq": 161224,
+            "pct": 4.0108
+          },
+          {
+            "rank": 2,
+            "token": "है",
+            "freq": 124980,
+            "pct": 3.1091
+          },
+          {
+            "rank": 3,
+            "token": "में",
+            "freq": 119516,
+            "pct": 2.9732
+          },
+          {
+            "rank": 4,
+            "token": "की",
+            "freq": 93719,
+            "pct": 2.3315
+          },
+          {
+            "rank": 5,
+            "token": "को",
+            "freq": 70140,
+            "pct": 1.7449
+          },
+          {
+            "rank": 6,
+            "token": "से",
+            "freq": 69820,
+            "pct": 1.7369
+          },
+          {
+            "rank": 7,
+            "token": "और",
+            "freq": 68472,
+            "pct": 1.7034
+          },
+          {
+            "rank": 8,
+            "token": "का",
+            "freq": 55401,
+            "pct": 1.3782
+          },
+          {
+            "rank": 9,
+            "token": "हैं",
+            "freq": 44480,
+            "pct": 1.1065
+          },
+          {
+            "rank": 10,
+            "token": "ने",
+            "freq": 42879,
+            "pct": 1.0667
+          }
+        ],
+        "coverage": {
+          "10": {
+            "types_needed": 3,
+            "pct_of_types": 0.0019,
+            "tokens_covered": 405720
+          },
+          "25": {
+            "types_needed": 15,
+            "pct_of_types": 0.0097,
+            "tokens_covered": 1018233
+          },
+          "50": {
+            "types_needed": 198,
+            "pct_of_types": 0.1278,
+            "tokens_covered": 2011378
+          },
+          "75": {
+            "types_needed": 1876,
+            "pct_of_types": 1.2106,
+            "tokens_covered": 3014880
+          },
+          "90": {
+            "types_needed": 10007,
+            "pct_of_types": 6.4576,
+            "tokens_covered": 3617797
+          },
+          "95": {
+            "types_needed": 26681,
+            "pct_of_types": 17.2175,
+            "tokens_covered": 3818789
+          },
+          "99": {
+            "types_needed": 114767,
+            "pct_of_types": 74.0604,
+            "tokens_covered": 3979576
+          }
+        }
+      }
+    },
+    "wikipedia": {
+      "raw": {
+        "label": "wikipedia (raw)",
+        "total_tokens": 5568761,
+        "total_types": 403797,
+        "ttr": 0.072511,
+        "hapax_count": 271292,
+        "hapax_pct": 67.19,
+        "zipf_alpha": 1.2707,
+        "top_25": [
+          {
+            "rank": 1,
+            "token": "के",
+            "freq": 221872,
+            "pct": 3.9842
+          },
+          {
+            "rank": 2,
+            "token": "में",
+            "freq": 168524,
+            "pct": 3.0262
+          },
+          {
+            "rank": 3,
+            "token": "की",
+            "freq": 108510,
+            "pct": 1.9485
+          },
+          {
+            "rank": 4,
+            "token": "और",
+            "freq": 101457,
+            "pct": 1.8219
+          },
+          {
+            "rank": 5,
+            "token": "का",
+            "freq": 93058,
+            "pct": 1.6711
+          },
+          {
+            "rank": 6,
+            "token": "है।",
+            "freq": 85848,
+            "pct": 1.5416
+          },
+          {
+            "rank": 7,
+            "token": "से",
+            "freq": 84048,
+            "pct": 1.5093
+          },
+          {
+            "rank": 8,
+            "token": "को",
+            "freq": 63877,
+            "pct": 1.1471
+          },
+          {
+            "rank": 9,
+            "token": "==",
+            "freq": 60596,
+            "pct": 1.0881
+          },
+          {
+            "rank": 10,
+            "token": "*",
+            "freq": 55486,
+            "pct": 0.9964
+          }
+        ],
+        "coverage": {
+          "10": {
+            "types_needed": 4,
+            "pct_of_types": 0.001,
+            "tokens_covered": 600363
+          },
+          "25": {
+            "types_needed": 21,
+            "pct_of_types": 0.0052,
+            "tokens_covered": 1404713
+          },
+          "50": {
+            "types_needed": 370,
+            "pct_of_types": 0.0916,
+            "tokens_covered": 2785068
+          },
+          "75": {
+            "types_needed": 4110,
+            "pct_of_types": 1.0178,
+            "tokens_covered": 4176672
+          },
+          "90": {
+            "types_needed": 37626,
+            "pct_of_types": 9.318,
+            "tokens_covered": 5011887
+          },
+          "95": {
+            "types_needed": 128932,
+            "pct_of_types": 31.9299,
+            "tokens_covered": 5290323
+          },
+          "99": {
+            "types_needed": 348110,
+            "pct_of_types": 86.2092,
+            "tokens_covered": 5513074
+          }
+        }
+      },
+      "clean": {
+        "label": "wikipedia (clean)",
+        "total_tokens": 5075426,
+        "total_types": 190505,
+        "ttr": 0.037535,
+        "hapax_count": 107521,
+        "hapax_pct": 56.44,
+        "zipf_alpha": 1.4322,
+        "top_25": [
+          {
+            "rank": 1,
+            "token": "के",
+            "freq": 222711,
+            "pct": 4.388
+          },
+          {
+            "rank": 2,
+            "token": "में",
+            "freq": 175794,
+            "pct": 3.4636
+          },
+          {
+            "rank": 3,
+            "token": "है",
+            "freq": 149397,
+            "pct": 2.9435
+          },
+          {
+            "rank": 4,
+            "token": "की",
+            "freq": 113201,
+            "pct": 2.2304
+          },
+          {
+            "rank": 5,
+            "token": "और",
+            "freq": 101836,
+            "pct": 2.0065
+          },
+          {
+            "rank": 6,
+            "token": "का",
+            "freq": 93516,
+            "pct": 1.8425
+          },
+          {
+            "rank": 7,
+            "token": "से",
+            "freq": 85895,
+            "pct": 1.6924
+          },
+          {
+            "rank": 8,
+            "token": "को",
+            "freq": 64604,
+            "pct": 1.2729
+          },
+          {
+            "rank": 9,
+            "token": "हैं",
+            "freq": 52534,
+            "pct": 1.0351
+          },
+          {
+            "rank": 10,
+            "token": "एक",
+            "freq": 48348,
+            "pct": 0.9526
+          }
+        ],
+        "coverage": {
+          "10": {
+            "types_needed": 3,
+            "pct_of_types": 0.0016,
+            "tokens_covered": 547902
+          },
+          "25": {
+            "types_needed": 15,
+            "pct_of_types": 0.0079,
+            "tokens_covered": 1272765
+          },
+          "50": {
+            "types_needed": 240,
+            "pct_of_types": 0.126,
+            "tokens_covered": 2539557
+          },
+          "75": {
+            "types_needed": 2153,
+            "pct_of_types": 1.1302,
+            "tokens_covered": 3806650
+          },
+          "90": {
+            "types_needed": 11768,
+            "pct_of_types": 6.1773,
+            "tokens_covered": 4567891
+          },
+          "95": {
+            "types_needed": 32169,
+            "pct_of_types": 16.8862,
+            "tokens_covered": 4821658
+          },
+          "99": {
+            "types_needed": 139751,
+            "pct_of_types": 73.3582,
+            "tokens_covered": 5024672
+          }
+        }
+      }
+    }
+  }
+}

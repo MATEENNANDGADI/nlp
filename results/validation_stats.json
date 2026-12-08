@@ -1,0 +1,64 @@
+{
+  "combined": {
+    "file": "hindi_utf8.txt",
+    "raw_bytes": 154537315,
+    "utf8_bytes": 154537315,
+    "utf8_mb": 147.38,
+    "has_bom": false,
+    "had_crlf": false,
+    "strict_utf8_valid": true,
+    "lines": 178256,
+    "whitespace_words": 11654757,
+    "characters": 61826210
+  },
+  "sources": {
+    "iitb": {
+      "file": "corpus_sources\\iitb_raw.txt",
+      "raw_bytes": 4397042,
+      "utf8_bytes": 4397042,
+      "utf8_mb": 4.19,
+      "has_bom": false,
+      "had_crlf": false,
+      "strict_utf8_valid": true,
+      "lines": 10000,
+      "whitespace_words": 347240,
+      "characters": 1857192
+    },
+    "indiccorp": {
+      "file": "corpus_sources\\indiccorp_raw.txt",
+      "raw_bytes": 20338420,
+      "utf8_bytes": 20338420,
+      "utf8_mb": 19.4,
+      "has_bom": false,
+      "had_crlf": false,
+      "strict_utf8_valid": true,
+      "lines": 50000,
+      "whitespace_words": 1553976,
+      "characters": 7968822
+    },
+    "sangraha": {
+      "file": "corpus_sources\\sangraha_raw.txt",
+      "raw_bytes": 54360296,
+      "utf8_bytes": 54360296,
+      "utf8_mb": 51.84,
+      "has_bom": false,
+      "had_crlf": false,
+      "strict_utf8_valid": true,
+      "lines": 88256,
+      "whitespace_words": 4184780,
+      "characters": 21453588
+    },
+    "wikipedia": {
+      "file": "corpus_sources\\wikipedia_raw.txt",
+      "raw_bytes": 75441557,
+      "utf8_bytes": 75441557,
+      "utf8_mb": 71.95,
+      "has_bom": false,
+      "had_crlf": false,
+      "strict_utf8_valid": true,
+      "lines": 30000,
+      "whitespace_words": 5568761,
+      "characters": 30546608
+    }
+  }
+}
